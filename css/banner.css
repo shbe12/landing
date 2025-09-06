@@ -1,0 +1,18 @@
+.banner {
+    background-size: cover;
+    background-position: center;
+    padding: 200px 0;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+}
+.banner h1{
+  color:white
+}
+
+.banner p{
+  color: white;
+  opacity: 0.9;
+  font-size: 15px ;
+}
